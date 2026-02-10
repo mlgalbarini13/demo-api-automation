@@ -1,0 +1,53 @@
+# ======================
+# Virtual environments
+# ======================
+.venv/
+venv/
+env/
+
+# ======================
+# Python cache / build
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ======================
+# Pytest
+# ======================
+.pytest_cache/
+.coverage
+coverage.xml
+
+# ======================
+# Reports
+# ======================
+allure-results/
+allure-report/
+junit.xml
+*.xml
+report.html
+
+# ======================
+# Environment variables
+# ======================
+.env
+.env.*
+
+# ======================
+# OS / IDE
+# ======================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ======================
+# Logs
+# ======================
+*.log
